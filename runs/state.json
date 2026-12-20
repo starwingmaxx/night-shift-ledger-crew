@@ -26,6 +26,30 @@
       "attempts": 1,
       "finishedAt": "2026-12-20T01:04:00.880Z",
       "reportFile": "morning-report-2026-12-20T01-03-42-877Z.md"
+    },
+    {
+      "n": 4,
+      "status": "complete",
+      "startedAt": "2026-12-20T01:29:01.042Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T01:29:17.230Z",
+      "reportFile": "morning-report-2026-12-20T01-29-01-131Z.md"
+    },
+    {
+      "n": 5,
+      "status": "complete",
+      "startedAt": "2026-12-20T01:54:17.378Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T01:54:32.036Z",
+      "reportFile": "morning-report-2026-12-20T01-54-17-431Z.md"
+    },
+    {
+      "n": 6,
+      "status": "complete",
+      "startedAt": "2026-12-20T02:19:32.135Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T02:19:48.635Z",
+      "reportFile": "morning-report-2026-12-20T02-19-32-200Z.md"
     }
   ]
 }

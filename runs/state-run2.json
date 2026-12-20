@@ -1,0 +1,15 @@
+{
+  "startedAt": "2026-12-20T06:45:09.821Z",
+  "hours": 6,
+  "intervalMin": 25,
+  "cycles": [
+    {
+      "n": 1,
+      "status": "complete",
+      "startedAt": "2026-12-20T06:45:09.822Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T06:45:35.213Z",
+      "reportFile": "morning-report-2026-12-20T06-45-09-831Z.md"
+    }
+  ]
+}

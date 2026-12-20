@@ -87,5 +87,10 @@ omega validate --spec agents/fixer.agent.json --json
 - Crew cycle verified live against the real ledger and results state:
   scanner found the genuinely overdue item, fixer ticketed it, quality check
   exited 0, morning report written.
-- The 6-hour run and pull-the-plug test are executed from this repo; their
-  logs under `runs/` are the evidence.
+- Pull-the-plug test passed on run 1 (2026-12-20 10:03 JST: killed
+  mid-sleep, restarted, completed cycles skipped, no duplicate ticket).
+- Run 1 itself stopped after cycle 6 (~1h49m) when the process was
+  killed externally with no error log — it does NOT count as the
+  6-hour run. A fresh full run (run 2, `runs/state-run2.json`,
+  `runs/night-run-run2.log`) started 2026-12-20 15:45 JST and is the
+  run whose log will be submitted; see `runs/RUN-2026-12-20.md`.
