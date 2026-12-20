@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/night-shift-ledger-crew.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/night-shift-ledger-crew.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "night-shift-ledger-crew-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "night-shift-ledger-crew-framework",
+            "role": "baseline",
+            "workflowId": "night-shift-ledger-crew-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/night-shift-ledger-crew-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "night-shift-ledger-crew-framework-night-shift-ledger-crew-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "night-shift-ledger-crew-framework",
+        "optimizer": "workflow",
+        "workflowId": "night-shift-ledger-crew-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/night-shift-ledger-crew-framework-night-shift-ledger-crew-workflow-workflow-eval.json"
+  ]
+}
