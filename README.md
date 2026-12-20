@@ -89,8 +89,11 @@ omega validate --spec agents/fixer.agent.json --json
   exited 0, morning report written.
 - Pull-the-plug test passed on run 1 (2026-12-20 10:03 JST: killed
   mid-sleep, restarted, completed cycles skipped, no duplicate ticket).
-- Run 1 itself stopped after cycle 6 (~1h49m) when the process was
-  killed externally with no error log — it does NOT count as the
-  6-hour run. A fresh full run (run 2, `runs/state-run2.json`,
-  `runs/night-run-run2.log`) started 2026-12-20 15:45 JST and is the
-  run whose log will be submitted; see `runs/RUN-2026-12-20.md`.
+- Run 1 stopped after cycle 6 (~1h49m) and run 2 stopped after cycle 4
+  (~1h16m, 0 failed) — both processes vanished externally with no error
+  or signal log, so neither counts as the 6-hour run.
+- Run 3 (`runs/state-run3.json`, `runs/night-run-run3.log`) started
+  2026-12-21 08:57 JST inside a tmux session (so it survives the
+  launching shell), 6-hour window ending 2026-12-21 14:57 JST.
+  Completion is verified from the log, never assumed; see
+  `runs/RUN-2026-12-20.md`.
