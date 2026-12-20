@@ -1,0 +1,31 @@
+{
+  "startedAt": "2026-12-20T00:30:45.900Z",
+  "hours": 6,
+  "intervalMin": 25,
+  "cycles": [
+    {
+      "n": 1,
+      "status": "complete",
+      "startedAt": "2026-12-20T00:30:45.900Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T00:31:00.676Z",
+      "reportFile": "morning-report-2026-12-20T00-30-45-910Z.md"
+    },
+    {
+      "n": 2,
+      "status": "complete",
+      "startedAt": "2026-12-20T00:56:00.796Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T00:56:16.700Z",
+      "reportFile": "morning-report-2026-12-20T00-56-00-830Z.md"
+    },
+    {
+      "n": 3,
+      "status": "complete",
+      "startedAt": "2026-12-20T01:03:42.868Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-20T01:04:00.880Z",
+      "reportFile": "morning-report-2026-12-20T01-03-42-877Z.md"
+    }
+  ]
+}

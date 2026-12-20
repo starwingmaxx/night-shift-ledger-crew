@@ -1,0 +1,11 @@
+[2026-12-20T00:30:45.901Z] cycle 1 start (attempt 1)
+[2026-12-20T00:31:00.677Z] cycle 1 complete, report morning-report-2026-12-20T00-30-45-910Z.md
+[2026-12-20T00:31:00.677Z] sleeping 25 min
+[2026-12-20T00:56:00.814Z] cycle 2 start (attempt 1)
+[2026-12-20T00:56:16.700Z] cycle 2 complete, report morning-report-2026-12-20T00-56-00-830Z.md
+[2026-12-20T00:56:16.700Z] sleeping 25 min
+[2026-12-20T01:03:30.152Z] signal received, exiting; state already saved
+[2026-12-20T01:03:42.865Z] resuming existing run startedAt=2026-12-20T00:30:45.900Z hours=6 intervalMin=25 (skipping complete=2, failed=0)
+[2026-12-20T01:03:42.868Z] cycle 3 start (attempt 1)
+[2026-12-20T01:04:00.881Z] cycle 3 complete, report morning-report-2026-12-20T01-03-42-877Z.md
+[2026-12-20T01:04:00.881Z] sleeping 25 min
