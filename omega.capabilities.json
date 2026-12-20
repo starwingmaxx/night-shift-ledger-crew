@@ -1,0 +1,10 @@
+{
+  "protocol": "omega-project-capabilities/v0",
+  "metadata": {
+    "source": "night-shift-ledger-crew",
+    "agentId": "night-shift-ledger-crew",
+    "note": "All capabilities are implemented in tools.ts (SDK path); no declared stubs remain."
+  },
+  "tools": [],
+  "skills": []
+}
