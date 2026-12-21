@@ -37,6 +37,13 @@ repo's actual build/run history.
   was no Omega-side alert or auto-restart. A watchdog option for
   overnight runs is the single biggest missing piece for this use case.
 
+- Update (2026-12-21): runs 1–3 all died the same silent way. The run that
+  finally completed the full 6 hours (run 4: 15 cycles, 0 failed) did so
+  only after we replaced the long-lived process with a scheduled-launch
+  design — an external scheduler started one cycle at a time and the run
+  resumed from `runs/state-run4.json`. That workaround is exactly the
+  watchdog/supervisor Omega does not provide.
+
 ## One line
 The pair genuinely works for overnight chores — Tirion builds it,
 Omega keeps it going — but the proof trail (SonarQube link, shareable

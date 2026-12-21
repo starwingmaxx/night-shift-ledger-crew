@@ -1,0 +1,73 @@
+[2026-12-21T03:13:09.403Z] cycle 1 start (attempt 1)
+[2026-12-21T03:13:24.041Z] cycle 1 complete, report morning-report-2026-12-21T03-13-09-412Z.md
+[2026-12-21T03:13:24.041Z] sleeping 25 min
+[2026-12-21T03:13:24.343Z] signal received, exiting; state already saved
+[2026-12-21T03:41:01.631Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=1, failed=0)
+[2026-12-21T03:41:01.636Z] cycle 2 start (attempt 1)
+[2026-12-21T03:41:15.657Z] cycle 2 complete, report morning-report-2026-12-21T03-41-01-641Z.md
+[2026-12-21T03:41:15.657Z] sleeping 25 min
+[2026-12-21T03:41:16.432Z] signal received, exiting; state already saved
+[2026-12-21T04:06:05.562Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=2, failed=0)
+[2026-12-21T04:06:05.572Z] cycle 3 start (attempt 1)
+[2026-12-21T04:06:20.248Z] cycle 3 complete, report morning-report-2026-12-21T04-06-05-578Z.md
+[2026-12-21T04:06:20.249Z] sleeping 25 min
+[2026-12-21T04:06:20.540Z] signal received, exiting; state already saved
+[2026-12-21T04:28:14.961Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=3, failed=0)
+[2026-12-21T04:28:14.968Z] cycle 4 start (attempt 1)
+[2026-12-21T04:28:31.621Z] cycle 4 complete, report morning-report-2026-12-21T04-28-14-977Z.md
+[2026-12-21T04:28:31.622Z] sleeping 25 min
+[2026-12-21T04:28:31.939Z] signal received, exiting; state already saved
+[2026-12-21T04:56:03.644Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=4, failed=0)
+[2026-12-21T04:56:03.659Z] cycle 5 start (attempt 1)
+[2026-12-21T04:56:20.052Z] cycle 5 complete, report morning-report-2026-12-21T04-56-03-666Z.md
+[2026-12-21T04:56:20.052Z] sleeping 25 min
+[2026-12-21T04:56:20.898Z] signal received, exiting; state already saved
+[2026-12-21T05:21:02.123Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=5, failed=0)
+[2026-12-21T05:21:02.134Z] cycle 6 start (attempt 1)
+[2026-12-21T05:21:18.326Z] cycle 6 complete, report morning-report-2026-12-21T05-21-02-140Z.md
+[2026-12-21T05:21:18.327Z] sleeping 25 min
+[2026-12-21T05:21:19.094Z] signal received, exiting; state already saved
+[2026-12-21T05:43:14.538Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=6, failed=0)
+[2026-12-21T05:43:14.547Z] cycle 7 start (attempt 1)
+[2026-12-21T05:43:31.183Z] cycle 7 complete, report morning-report-2026-12-21T05-43-14-554Z.md
+[2026-12-21T05:43:31.183Z] sleeping 25 min
+[2026-12-21T05:43:31.285Z] signal received, exiting; state already saved
+[2026-12-21T06:11:07.211Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=7, failed=0)
+[2026-12-21T06:11:07.229Z] cycle 8 start (attempt 1)
+[2026-12-21T06:11:24.717Z] cycle 8 complete, report morning-report-2026-12-21T06-11-07-236Z.md
+[2026-12-21T06:11:24.717Z] sleeping 25 min
+[2026-12-21T06:11:25.304Z] signal received, exiting; state already saved
+[2026-12-21T06:36:00.429Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=8, failed=0)
+[2026-12-21T06:36:00.449Z] cycle 9 start (attempt 1)
+[2026-12-21T06:36:16.921Z] cycle 9 complete, report morning-report-2026-12-21T06-36-00-456Z.md
+[2026-12-21T06:36:16.921Z] sleeping 25 min
+[2026-12-21T06:36:17.875Z] signal received, exiting; state already saved
+[2026-12-21T06:58:17.210Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=9, failed=0)
+[2026-12-21T06:58:17.224Z] cycle 10 start (attempt 1)
+[2026-12-21T06:58:35.311Z] cycle 10 complete, report morning-report-2026-12-21T06-58-17-231Z.md
+[2026-12-21T06:58:35.312Z] sleeping 25 min
+[2026-12-21T06:58:35.443Z] signal received, exiting; state already saved
+[2026-12-21T07:26:01.820Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=10, failed=0)
+[2026-12-21T07:26:01.850Z] cycle 11 start (attempt 1)
+[2026-12-21T07:26:19.469Z] cycle 11 complete, report morning-report-2026-12-21T07-26-01-858Z.md
+[2026-12-21T07:26:19.470Z] sleeping 25 min
+[2026-12-21T07:26:20.294Z] signal received, exiting; state already saved
+[2026-12-21T07:51:01.638Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=11, failed=0)
+[2026-12-21T07:51:01.661Z] cycle 12 start (attempt 1)
+[2026-12-21T07:51:18.461Z] cycle 12 complete, report morning-report-2026-12-21T07-51-01-668Z.md
+[2026-12-21T07:51:18.462Z] sleeping 25 min
+[2026-12-21T07:51:19.150Z] signal received, exiting; state already saved
+[2026-12-21T08:13:09.795Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=12, failed=0)
+[2026-12-21T08:13:09.822Z] cycle 13 start (attempt 1)
+[2026-12-21T08:13:25.453Z] cycle 13 complete, report morning-report-2026-12-21T08-13-09-828Z.md
+[2026-12-21T08:13:25.453Z] sleeping 25 min
+[2026-12-21T08:13:26.188Z] signal received, exiting; state already saved
+[2026-12-21T08:41:07.048Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=13, failed=0)
+[2026-12-21T08:41:07.063Z] cycle 14 start (attempt 1)
+[2026-12-21T08:41:29.261Z] cycle 14 complete, report morning-report-2026-12-21T08-41-07-073Z.md
+[2026-12-21T08:41:29.262Z] sleeping 25 min
+[2026-12-21T08:41:29.763Z] signal received, exiting; state already saved
+[2026-12-21T09:06:09.675Z] resuming existing run startedAt=2026-12-21T03:13:09.392Z hours=6 intervalMin=25 (skipping complete=14, failed=0)
+[2026-12-21T09:06:09.700Z] cycle 15 start (attempt 1)
+[2026-12-21T09:06:31.006Z] cycle 15 complete, report morning-report-2026-12-21T09-06-09-711Z.md
+[2026-12-21T09:06:31.015Z] NIGHT RUN WINDOW ENDED: complete=15 failed=0 interrupted=0

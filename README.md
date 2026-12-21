@@ -82,18 +82,28 @@ omega validate --spec agents/fixer.agent.json --json
   locally (see `run_quality_check`); the SonarQube Cloud project link is part
   of the hackathon submission package.
 
-## Honest status (2026-12-20)
+## Honest status (2026-12-21)
 
 - Crew cycle verified live against the real ledger and results state:
   scanner found the genuinely overdue item, fixer ticketed it, quality check
   exited 0, morning report written.
 - Pull-the-plug test passed on run 1 (2026-12-20 10:03 JST: killed
   mid-sleep, restarted, completed cycles skipped, no duplicate ticket).
-- Run 1 stopped after cycle 6 (~1h49m) and run 2 stopped after cycle 4
-  (~1h16m, 0 failed) — both processes vanished externally with no error
-  or signal log, so neither counts as the 6-hour run.
-- Run 3 (`runs/state-run3.json`, `runs/night-run-run3.log`) started
-  2026-12-21 08:57 JST inside a tmux session (so it survives the
-  launching shell), 6-hour window ending 2026-12-21 14:57 JST.
-  Completion is verified from the log, never assumed; see
-  `runs/RUN-2026-12-20.md`.
+- Runs 1–3 all stopped early when their long-lived processes vanished
+  externally with no error log (run 1: 6 cycles/~1h49m; run 2: 4 cycles/
+  ~1h16m; run 3: 3 cycles), so none of them counts as the 6-hour run.
+- **Run 4 completed the 6-hour window** (`runs/state-run4.json`,
+  `runs/night-run-run4.log`): started 2026-12-21 12:13 JST, run in
+  scheduled-launch mode (one cycle per launch, no long-lived process to
+  lose), 15 cycles complete / 0 failed / 0 interrupted, final log line
+  `NIGHT RUN WINDOW ENDED: complete=15 failed=0 interrupted=0` at
+  18:06 JST, at the end of the 6-hour window (12:13 + 6h).
+- Demo video: `demo-video.mp4` (170 seconds, under the 3-minute limit),
+  built with ffmpeg from `VIDEO-SCRIPT.md`, using run 4's real numbers
+  (final morning report: 347 tracked / 334 decided / 13 pending,
+  quality check exit 0).
+- Still open (organiser-side registration steps): the SonarQube Cloud
+  project link and the WeMakeDevs project page / feedback form, both of
+  which require the organiser accounts' GitHub OAuth signup and hackathon
+  registration. `FEEDBACK-DRAFT.md` is ready to submit the moment the
+  project page exists.

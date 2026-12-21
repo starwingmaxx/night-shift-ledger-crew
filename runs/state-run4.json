@@ -1,0 +1,127 @@
+{
+  "startedAt": "2026-12-21T03:13:09.392Z",
+  "hours": 6,
+  "intervalMin": 25,
+  "cycles": [
+    {
+      "n": 1,
+      "status": "complete",
+      "startedAt": "2026-12-21T03:13:09.403Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T03:13:24.041Z",
+      "reportFile": "morning-report-2026-12-21T03-13-09-412Z.md"
+    },
+    {
+      "n": 2,
+      "status": "complete",
+      "startedAt": "2026-12-21T03:41:01.636Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T03:41:15.657Z",
+      "reportFile": "morning-report-2026-12-21T03-41-01-641Z.md"
+    },
+    {
+      "n": 3,
+      "status": "complete",
+      "startedAt": "2026-12-21T04:06:05.571Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T04:06:20.248Z",
+      "reportFile": "morning-report-2026-12-21T04-06-05-578Z.md"
+    },
+    {
+      "n": 4,
+      "status": "complete",
+      "startedAt": "2026-12-21T04:28:14.968Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T04:28:31.621Z",
+      "reportFile": "morning-report-2026-12-21T04-28-14-977Z.md"
+    },
+    {
+      "n": 5,
+      "status": "complete",
+      "startedAt": "2026-12-21T04:56:03.658Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T04:56:20.051Z",
+      "reportFile": "morning-report-2026-12-21T04-56-03-666Z.md"
+    },
+    {
+      "n": 6,
+      "status": "complete",
+      "startedAt": "2026-12-21T05:21:02.134Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T05:21:18.326Z",
+      "reportFile": "morning-report-2026-12-21T05-21-02-140Z.md"
+    },
+    {
+      "n": 7,
+      "status": "complete",
+      "startedAt": "2026-12-21T05:43:14.547Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T05:43:31.182Z",
+      "reportFile": "morning-report-2026-12-21T05-43-14-554Z.md"
+    },
+    {
+      "n": 8,
+      "status": "complete",
+      "startedAt": "2026-12-21T06:11:07.229Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T06:11:24.716Z",
+      "reportFile": "morning-report-2026-12-21T06-11-07-236Z.md"
+    },
+    {
+      "n": 9,
+      "status": "complete",
+      "startedAt": "2026-12-21T06:36:00.449Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T06:36:16.920Z",
+      "reportFile": "morning-report-2026-12-21T06-36-00-456Z.md"
+    },
+    {
+      "n": 10,
+      "status": "complete",
+      "startedAt": "2026-12-21T06:58:17.224Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T06:58:35.311Z",
+      "reportFile": "morning-report-2026-12-21T06-58-17-231Z.md"
+    },
+    {
+      "n": 11,
+      "status": "complete",
+      "startedAt": "2026-12-21T07:26:01.850Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T07:26:19.469Z",
+      "reportFile": "morning-report-2026-12-21T07-26-01-858Z.md"
+    },
+    {
+      "n": 12,
+      "status": "complete",
+      "startedAt": "2026-12-21T07:51:01.660Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T07:51:18.454Z",
+      "reportFile": "morning-report-2026-12-21T07-51-01-668Z.md"
+    },
+    {
+      "n": 13,
+      "status": "complete",
+      "startedAt": "2026-12-21T08:13:09.821Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T08:13:25.453Z",
+      "reportFile": "morning-report-2026-12-21T08-13-09-828Z.md"
+    },
+    {
+      "n": 14,
+      "status": "complete",
+      "startedAt": "2026-12-21T08:41:07.063Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T08:41:29.261Z",
+      "reportFile": "morning-report-2026-12-21T08-41-07-073Z.md"
+    },
+    {
+      "n": 15,
+      "status": "complete",
+      "startedAt": "2026-12-21T09:06:09.700Z",
+      "attempts": 1,
+      "finishedAt": "2026-12-21T09:06:31.005Z",
+      "reportFile": "morning-report-2026-12-21T09-06-09-711Z.md"
+    }
+  ]
+}
